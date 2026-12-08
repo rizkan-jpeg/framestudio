@@ -1,0 +1,24 @@
+/* FrameStudio identity: darkroom black, bone paper, safelight red, editorial serif. */
+@theme {
+    --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Cormorant Garamond', ui-serif, Georgia, serif;
+
+    --color-paper: #f4f0e8;
+    --color-surface: #fffdf9;
+    --color-ink: #171513;
+    --color-muted: #6f6860;
+    --color-line: #e3dccf;
+    --color-brand: #171513;
+    --color-brand-ink: #f4f0e8;
+    --color-accent: #c23b2c;
+    --color-night: #121110;
+    --color-bone: #ece6dc;
+    --color-side: #121110;
+    --color-side-ink: #ece6dc;
+    --color-ok: #2e6f4e;
+    --color-warn: #a05f12;
+    --color-danger: #b2342a;
+
+    --radius-ui: 2px;
+    --radius-panel: 4px;
+}
